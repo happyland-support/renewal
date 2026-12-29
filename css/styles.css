@@ -71,6 +71,13 @@ a {
   font-size: 14px;
 }
 
+/* 変更箇所 */
+
+.search li.change,
+.setting li.change {
+  background-color: var(--main_button_light_color);
+}
+
 /* 補足文字 */
 
 .sub_font {
@@ -1668,7 +1675,8 @@ h3.mail_title_detail {
   font-weight: bold;
 }
 
-.payment section .pic {
+.payment section .pic,
+.base_section_style .pic {
   padding: 16px 0;
   text-align: center;
 }
