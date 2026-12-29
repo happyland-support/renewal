@@ -5,6 +5,7 @@
 ハッピーランドのリニューアルを制作会社に伝えるための、**押して動かせる HTML の見本**（スマホの画面）。公開先は https://happyland-support.github.io/renewal/index.html （GitHub Pages）。
 
 - GitHub：`happyland-support/renewal`（**ichigo-support ではなく happyland-support のアカウント**。上げるときだけ `gh auth switch -u happyland-support` で切り替え、終わったら `gh auth switch -u ichigo-support` で戻す）。
+  - Windows の資格情報に ichigo-support が覚えられていて 403 で断られるときは、`git -c credential.helper= -c "credential.helper=!gh auth git-credential" push` で上げる（切り替えた gh のアカウントで上がる）。
 - このフォルダのコミットの名前は happyland-support（このフォルダだけの設定）。
 - 調査・直す候補・守るルールは 100 の README・`サイトの調査.md`・`サイト構築のルール.md`。
 
@@ -29,6 +30,7 @@
 ## 状況
 
 - 2025-01 までに約150ページを作り、制作会社に渡した。テストサイト（jjs.bz）の会員画面は、これをもとに作られている。
+- 2025-03〜04 に、Documents の「リニューアルサイト」で27ファイルを直していた（「女性は完全に無料」の説明・「申込み(有料)」のボタンを外す・変更箇所の色の印 `li.change` など）。git に入っていなかったので、2026-12-29 に合わせて入れた（フォルダは消した）。
 - 2026-10-16：シニア向けの案を足し始めた。目次を分類ごとに作り直し、全画面に見本ナビを付けた。
 - 整理が要るもの：どの目次にも載っていない画面が7つ（古い版のようなもの。目次の最後に分けてある）、メニューにあるのに画面が無いもの（サークル・よくある質問）。`setting_logout.html` の「年齢制限設定」のリンクが `setting_age_limit`（.html が無い）。
 
